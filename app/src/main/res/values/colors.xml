@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#3F51B5</color>
+    <color name="colorPrimaryDark">#303F9F</color>
+    <color name="colorAccent">#FF4081</color>
+    <!--greenColor-->
+    <color name="greenColorPrimary">#59B7A4</color>
+    <color name="greenColorPrimaryDark">#59B7A4</color>
+    <color name="greenColorAccent">#59B7A4</color>
+
+    <color name="tv_result">#12074e</color>
+    <color name="black">#000</color>
+    <color name="white">#fff</color>
+    <color name="home_background">#50C191</color>
+
+    <color name="grayColorPrimary">#64706D</color>
+    <color name="grayColorPrimaryDark">#64706D</color>
+    <color name="grayColorAccent">#64706D</color>
+
+    <color name="gray_white">#B3B7B6</color>
+    <color name="green_white">#50CF92</color>
+</resources>

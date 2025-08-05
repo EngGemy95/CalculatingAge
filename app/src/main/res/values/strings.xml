@@ -1,0 +1,76 @@
+<resources>
+    <string name="app_name">Age Calculation</string>
+    <string name="waiting">Waiting...</string>
+    <string name="year">Year</string>
+    <string name="month">Month</string>
+    <string name="day">Day</string>
+    <string name="calculate">Calculate</string>
+    <string name="year_y">Year</string>
+    <string name="month_m">Month</string>
+    <string name="day_d">Day</string>
+    <string name="elabrag">Elborg</string>
+    <string name="welcom">Welcome</string>
+    <string name="birthday">Born on</string>
+    <string name="SATURDAY">Saturday</string>
+    <string name="SUNDAY">Sunday</string>
+    <string name="MONDAY">Monday</string>
+    <string name="TUESDAY">Tuesday</string>
+    <string name="WEDNESDAY">Wednesday</string>
+    <string name="THURSDAY">Thursday</string>
+    <string name="FRIDAY">Friday</string>
+    <string name="home">Home</string>
+    <string name="more_apps">More Apps</string>
+    <string name="share">Share</string>
+    <string name="enter_your_birthday">Enter Your Birthday</string>
+    <string name="el7aml">Aries</string>
+    <string name="elthor">Taurus</string>
+    <string name="gawzaa">Gemini</string>
+    <string name="saratan">Cancer</string>
+    <string name="asd">Leo</string>
+    <string name="azraa">Virgo</string>
+    <string name="mezan">Libra</string>
+    <string name="akrab">Scorpio</string>
+    <string name="kos">Sagittarius</string>
+    <string name="gady">Capricorn</string>
+    <string name="dalw">Aquarius</string>
+    <string name="hoot">Pisces</string>
+    <string name="exit_app">Do yo want to exit app ?</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="exit_page">Exit page</string>
+    <string name="please_edite_year">please edite year</string>
+    <string name="maximum_30">maximum 30 </string>
+    <string name="lower_than_29_day">lower than 29 day</string>
+    <string name="begin_from_1_to_12">Month begin from 1 to 12</string>
+    <string name="edite_day">edite day</string>
+    <string name="please_enter_all_data">please enter all data</string>
+    <string name="birthday_date">Birthday Date</string>
+    <string name="your_age">Your Age</string>
+    <string name="day_born">Day Born</string>
+    <string name="hijri_day">Hijri Day</string>
+    <string name="warning_sdk">Warring This App not matching With your mobile</string>
+    <string name="ok">Ok</string>
+    <string name="cancel">cancel</string>
+    <string name="change_language">Change Language</string>
+    <string name="save">Save</string>
+    <string name="general_settings">General Settings</string>
+    <string name="english">English</string>
+    <string name="arabic">Arabic</string>
+    <string name="application_color">Application Color</string>
+
+    <string-array name="hijriMonths">
+        <item>Muharram</item>
+        <item>Safar</item>
+        <item>Rabi Al-Awwal</item>
+        <item>Rabi Al-Akhr</item>
+        <item>Jumada Al-awwal</item>
+        <item>Jumada Al-Akhr</item>
+        <item>Rajab</item>
+        <item>Sha3ban</item>
+        <item>Ramadan</item>
+        <item>Shawwal</item>
+        <item>Dhul Qa3dah</item>
+        <item>Dhul Hijjah</item>
+    </string-array>
+
+</resources>

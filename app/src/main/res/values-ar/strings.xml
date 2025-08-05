@@ -1,0 +1,75 @@
+<resources>
+    <string name="app_name">حساب عمرك</string>
+    <string name="waiting">انتظر قليلا ...</string>
+    <string name="year">السنه</string>
+    <string name="month">الشهر</string>
+    <string name="day">اليوم</string>
+    <string name="calculate">أحسب</string>
+    <string name="year_y">سنه</string>
+    <string name="month_m">شهر</string>
+    <string name="day_d">يوم</string>
+    <string name="elabrag">البرج</string>
+    <string name="welcom">مرحبا بكم</string>
+    <string name="birthday">ولدت يوم</string>
+    <string name="SATURDAY">السبت</string>
+    <string name="SUNDAY">الأحد</string>
+    <string name="MONDAY">الأثنين</string>
+    <string name="TUESDAY">الثلاثاء</string>
+    <string name="WEDNESDAY">الأربعاء</string>
+    <string name="THURSDAY">الخميس</string>
+    <string name="FRIDAY">الجمعه</string>
+    <string name="home">الرئيسيه</string>
+    <string name="more_apps">تطبيقات أخرى</string>
+    <string name="share">مشاركه</string>
+    <string name="enter_your_birthday">أدخل يوم ميلادك</string>
+    <string name="el7aml">الحمل</string>
+    <string name="elthor">الثّور</string>
+    <string name="gawzaa">الجوزاء</string>
+    <string name="saratan">السّرطان</string>
+    <string name="asd">الأسد</string>
+    <string name="azraa">العذراء</string>
+    <string name="mezan">الميزان</string>
+    <string name="akrab">العقرب</string>
+    <string name="kos">القوس</string>
+    <string name="gady">الجدى</string>
+    <string name="dalw">الدّلو</string>
+    <string name="hoot">الحوت</string>
+    <string name="exit_app">هل تريد أن تغلق البرنامج ؟</string>
+    <string name="yes">نعم</string>
+    <string name="no">لا</string>
+    <string name="exit_page">شاشه الإغلاق</string>
+    <string name="please_edite_year">من فضلك راجع السنه</string>
+    <string name="maximum_30">ينتهى يوم 30</string>
+    <string name="lower_than_29_day">لا يزيد عن 29 يوم</string>
+    <string name="begin_from_1_to_12">الشهر يبدأ من 1 الى 12</string>
+    <string name="edite_day">اضبط اليوم</string>
+    <string name="please_enter_all_data">من فضلك تأكد من ادخال كل البيانات</string>
+    <string name="birthday_date">تاريخ الميلاد</string>
+    <string name="your_age">السن الخاص بك</string>
+    <string name="day_born">يوم ولادتك</string>
+    <string name="hijri_day">يوم ميلادك الهجرى</string>
+    <string name="warning_sdk">تحذير هذا التطبيق غير متطابق مع هاتفك</string>
+    <string name="ok">موافق</string>
+    <string name="cancel">إغلاق</string>
+    <string name="change_language">Change Language</string>
+    <string name="save">Save</string>
+    <string name="general_settings">General Settings</string>
+    <string name="english">English</string>
+    <string name="arabic">Arabic</string>
+    <string name="application_color">Application Color</string>
+
+    <string-array name="hijriMonths">
+        <item>محرم</item>
+        <item>صفر</item>
+        <item>ربيع الأول</item>
+        <item>ربيع الآخر</item>
+        <item>جمادى الأول</item>
+        <item>جمادى الآخره</item>
+        <item>رجب</item>
+        <item>شعبان</item>
+        <item>رمضان</item>
+        <item>شوال</item>
+        <item>ذو القعده</item>
+        <item>ذو الحجه</item>
+    </string-array>
+</resources>

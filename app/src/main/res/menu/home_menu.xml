@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item android:id="@+id/menu_share"
+        android:title="@string/share"
+        android:icon="@drawable/share"
+        app:showAsAction="ifRoom"
+        />
+    <item android:id="@+id/menu_moreApps" android:title="@string/more_apps"/>
+
+
+    <item android:id="@+id/change_lang" android:title="@string/change_language"/>
+
+
+</menu>
